@@ -1,1 +1,1 @@
-Welcome to the Group-6 wiki!
+This is the Meetings page.
