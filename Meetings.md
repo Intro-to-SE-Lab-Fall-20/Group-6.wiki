@@ -1,4 +1,4 @@
-<u>Meetings every Monday, Wednesday, and Friday.</u>
+<b><u>Meetings every Monday, Wednesday, and Friday.</u></b>
 
 <b>8-21-20 | 6 P.M - 7 P.M</b>
 Discussed beginning requirements, meeting times and days, and the overall objective of the software.
@@ -12,5 +12,5 @@ Worked on the SRS document.
 <b>8-28-20</b>
 No Meeting
 
-<b>8-30-20   6 P.M - 7 P.M<b>
+<b>8-30-20   6 P.M - 7 P.M</b>
 Worked on SRS Document.
