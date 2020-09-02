@@ -12,8 +12,8 @@ Worked on the SRS document.
 <b>8-28-20:</b>
 No Meeting
 
-<b>8-30-20   6 P.M - 7 P.M:</b>
+<b>8-30-20 | 6 P.M - 7 P.M:</b>
 Worked on SRS Document.
 
-<b>9-02-20   6 P.M - 7 P.M:</b>
+<b>9-02-20 | 6 P.M - 7 P.M:</b>
 Revise the SRS Document.
