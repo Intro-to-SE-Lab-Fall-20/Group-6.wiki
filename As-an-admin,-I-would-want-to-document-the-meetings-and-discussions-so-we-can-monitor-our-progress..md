@@ -1,1 +1,0 @@
-Documenting each meeting so we can stay informed on what we have done and what needs to be done
