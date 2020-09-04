@@ -1,23 +1,21 @@
-<h1>As a SEECMAIL user I want to have the ability to compose Emails and the ability to send Emails.<h1/>
+# As a SEECMAIL user I want to have the ability to compose Emails and the ability to send Emails.
 
-<h3>Priority: High<h3/>
-<h3>Risk: High<h3/>
-<h3>Core Feature<h3/>
-<h3>Story Points: 5<h3/>
+## Priority: High
+## Risk: High
+## Core Feature
+## Story Points: 5
 
-<h3>Sub Stories:<h3/>
+## Sub Stories: 
 * As a SEECMAIL user I should be able to compose an Email.
 * As a SEECMAIL user I should be able to send an Email that I have written.
 * As a SEECMAIL user I should be able to enter a recipient name, Email subject, and message.
 
-<h3>Task Breakdown<h3/>
+## Task Breakdown
 * Create icon for composing an Email.
 * Create text boxes for recipient Email, subject, and message.
 * Create button functions to compose Email.
 * Create button functions to send Email.
 * Link functions to database.
-
-This is the User Stories page.
 
 # User Story: Searching and Forwarding Emails
 
@@ -50,20 +48,3 @@ As a SEECMAIL user, I want to be able to search my emails and forward emails.
 1. If the user searches for a term, then only the emails with the search term will be displayed on the homepage
 2. If the user clears the search, then the all of the previously received emails will be displayed on the homepage
 3. If the user forwards the email, then the client will forward the email to the provided email address
-
-<h1>User Story: Creating File Attachments</h1>
-As a SEECMAIL user, I want to have the option to send files as attachments to the recipient.
-<h2> Priority: High </h2>
-<h2> Risk: Medium </h2>
-<h2> Additional Feature </h2>
-<h2> Story Points: 3 </h2>
-<h2> Sub Stories: </h2>
-<ul>
-<li> As a SEECMAIL user, I should be able to send an attachment</li>
-<li> As a SEECMAIL user, I should have the ability to add several files to the email </li>
-</ul>
-<h2> Task Breakdown </h2>
-<ul>
-<li> Create an icon to open the files that wanted to be attached in the email</li>
-<li> Create button function to submit the files attachments into the email </li>
-</ul>
