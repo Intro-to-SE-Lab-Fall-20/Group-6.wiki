@@ -1,8 +1,9 @@
-<h1>As a SEECMAIL user, I want to have the option to send files as attachments to the recipient.</h1>
+<h1>User Story: Creating File Attachments</h1>
+As a SEECMAIL user, I want to have the option to send files as attachments to the recipient.
 <h2> Priority: High </h2>
 <h2> Risk: Medium </h2>
 <h2> Additional Feature </h2>
-<h2> Story Point: 3 </h2>
+<h2> Story Points: 3 </h2>
 <h2> Sub Stories: </h2>
 <ul>
 <li> As a SEECMAIL user, I should be able to send an attachment</li>
