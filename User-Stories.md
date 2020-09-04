@@ -50,21 +50,21 @@ As a SEECMAIL user, I want to be able to search my emails and forward emails.
 
 As a SEEC-mail user, I would like to ability to login and logout with ease. 
 
-<b>Priority: High</b>
+## Priority: High 
 
-<b>Risk: High</b>
+## Risk: High
 
-<b>Core Feature</b>
+## Core Feature
 
-<b>Story Points: 7</b>
+## Story Points: 7
 
-<b>Sub Stories:</b>
+## Sub Stories:
 
 * As a SEEC-mail user I would like the ability to create a new user login with a new user button. 
 * As a SEEC-mail user I would like to have a clear login and logout button for ease of use.
 * As a SEEC-mail user I would like to have the user login to be saved so i can use it again.
 
-<b>Task Breakdown:</b>
+## Task Breakdown:
 
 * Create Icon for login, logout, and New User.
 * Create button function for new user.
