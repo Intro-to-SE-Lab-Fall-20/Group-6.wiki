@@ -46,6 +46,32 @@ As a SEECMAIL user, I want to be able to search my emails and forward emails.
 * Give the user the ability to enter a forwarding email address into a designated To: area
 * Develop a send button that will forward the email to the provided email address
 
+<b>User Story: Login / Logout</b>
+
+As a SEEC-mail user, I would like to ability to login and logout with ease. 
+
+<b>Priority: High</b>
+
+<b>Risk: High</b>
+
+<b>Core Feature</b>
+
+<b>Story Points: 7</b>
+
+<b>Sub Stories:</b>
+
+* As a SEEC-mail user I would like the ability to create a new user login with a new user button. 
+* As a SEEC-mail user I would like to have a clear login and logout button for ease of use.
+* As a SEEC-mail user I would like to have the user login to be saved so i can use it again.
+
+<b>Task Breakdown:</b>
+
+*Create Icon for login, logout, and New User.
+*Create button function for new user.
+*Create button function for Login / Logout.
+*Link functions to UserLogin Database.
+*Make the UserLogin Database encrypted.
+
 ## Acceptance Test:
 1. If the user searches for a term, then only the emails with the search term will be displayed on the homepage
 2. If the user clears the search, then the all of the previously received emails will be displayed on the homepage
