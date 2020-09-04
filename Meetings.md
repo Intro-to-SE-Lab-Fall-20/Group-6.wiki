@@ -17,3 +17,6 @@ Worked on SRS Document.
 
 <b>9-02-20 | 6 P.M - 7:30 P.M:</b>
 Revise the SRS Document.
+
+<b>9-04-20 | 1 P.M - 2:30 P.M:</b>
+Look over grading rubric and finish work for Sprint 1.
