@@ -46,7 +46,7 @@ As a SEECMAIL user, I want to be able to search my emails and forward emails.
 * Give the user the ability to enter a forwarding email address into a designated To: area
 * Develop a send button that will forward the email to the provided email address
 
-##User Story: Login / Logout
+# User Story: Login / Logout
 
 As a SEEC-mail user, I would like to ability to login and logout with ease. 
 
