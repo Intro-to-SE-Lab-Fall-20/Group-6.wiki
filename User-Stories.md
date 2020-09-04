@@ -66,11 +66,11 @@ As a SEEC-mail user, I would like to ability to login and logout with ease.
 
 <b>Task Breakdown:</b>
 
-*Create Icon for login, logout, and New User.
-*Create button function for new user.
-*Create button function for Login / Logout.
-*Link functions to UserLogin Database.
-*Make the UserLogin Database encrypted.
+* Create Icon for login, logout, and New User.
+* Create button function for new user.
+* Create button function for Login / Logout.
+* Link functions to UserLogin Database.
+* Make the UserLogin Database encrypted.
 
 ## Acceptance Test:
 1. If the user searches for a term, then only the emails with the search term will be displayed on the homepage
