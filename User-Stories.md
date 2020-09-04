@@ -1,4 +1,6 @@
-# As a SEECMAIL user I want to have the ability to compose Emails and the ability to send Emails.
+# User Story: Composing Email
+
+As a SEECMAIL user I want to have the ability to compose Emails and the ability to send Emails.
 
 ## Priority: High
 ## Risk: High
