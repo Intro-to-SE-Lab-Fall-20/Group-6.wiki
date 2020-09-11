@@ -20,3 +20,9 @@ Revise the SRS Document.
 
 <b>9-04-20 | 1 P.M - 2:30 P.M:</b>
 Look over grading rubric and finish work for Sprint 1.
+
+<b>9-7-20:</b>
+No Meeting
+
+<b>9-9-20:</b>
+No Meeting
