@@ -26,3 +26,6 @@ No Meeting
 
 <b>9-9-20:</b>
 No Meeting
+
+<b>9-14-20 | 6 P.M - 6:40 P.M:</b>
+Discuss on the layout for the Class and Sequence Diagram
