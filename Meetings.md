@@ -30,5 +30,5 @@ No Meeting
 <b>9-14-20 | 6 P.M - 6:40 P.M:</b>
 Discuss on the layout for the Class and Sequence Diagram
 
-<b>9-14-20 | 6:30 P.M - 7:30 P.M:</b>
+<b>9-16-20 | 6:30 P.M - 7:30 P.M:</b>
 Looked over backend code for login feature and discussed further collaboration.
