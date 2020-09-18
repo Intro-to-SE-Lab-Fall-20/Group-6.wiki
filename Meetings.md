@@ -32,3 +32,6 @@ Discuss on the layout for the Class and Sequence Diagram
 
 <b>9-16-20 | 6:30 P.M - 7:30 P.M:</b>
 Looked over backend code for login feature and discussed further collaboration.
+
+<b>9-18-20 | 12:30 P.M - 1:00 P.M:</b>
+Discussing what each member are going to work on for the following week
