@@ -35,3 +35,6 @@ Looked over backend code for login feature and discussed further collaboration.
 
 <b>9-18-20 | 12:30 P.M - 1:00 P.M:</b>
 Discussing what each member are going to work on for the following week
+
+<b>9-21-20 | 6:00 P.M - 6:35 P.M:</b>
+Added some new features to SEECMail, and discussed ongoing progress of individual work.
