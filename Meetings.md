@@ -38,3 +38,6 @@ Discussing what each member are going to work on for the following week
 
 <b>9-21-20 | 6:00 P.M - 6:35 P.M:</b>
 Added some new features to SEECMail, and discussed ongoing progress of individual work.
+
+<b>9-23-20 | 6:00 P.M - 6:40 P.M:</b>
+Merged in Travis-ci, Testing updated seecmail_driver, and discuss some of the rubric requirements.
