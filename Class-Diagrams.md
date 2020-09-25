@@ -1,2 +1,2 @@
 <h2>Users Class Diagram</h2>
-![image](https://user-images.githubusercontent.com/55258185/94302998-c5c9b600-ff32-11ea-9a72-5ba4dd7457a8.png)
+![](https://github.com/Intro-to-SE-Lab-Fall-20/Group-6/issues/12#issuecomment-699085309)
