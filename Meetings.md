@@ -42,5 +42,5 @@ Added some new features to SEECMail, and discussed ongoing progress of individua
 <b>9-23-20 | 6:00 P.M - 6:40 P.M:</b>
 Merged in Travis-ci, Testing updated seecmail_driver, and discuss some of the rubric requirements.
 
-<b>9-25-20 | 1:20 P.M - 2:00 P.M:</b>
+<b>9-25-20 | 1:20 P.M - 2:30 P.M:</b>
 Completing the sprint 2 requirements
