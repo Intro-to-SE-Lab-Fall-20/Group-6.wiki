@@ -44,3 +44,6 @@ Merged in Travis-ci, Testing updated seecmail_driver, and discuss some of the ru
 
 <b>9-25-20 | 1:20 P.M - 2:30 P.M:</b>
 Completing the sprint 2 requirements
+
+<b>9-28-20 | 6:00 P.M - 6:40 P.M:</b>
+Discussed TinyMCE integration and SMTP server requirements.
