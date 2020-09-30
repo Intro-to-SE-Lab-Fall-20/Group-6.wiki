@@ -47,3 +47,6 @@ Completing the sprint 2 requirements
 
 <b>9-28-20 | 6:00 P.M - 6:40 P.M:</b>
 Discussed TinyMCE integration and SMTP server requirements.
+
+<b>9-30-20 | 6:00 P.M - 6:40 P.M:</b>
+Discussing the Sprint 3 Rubrics
