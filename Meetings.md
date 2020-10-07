@@ -50,3 +50,12 @@ Discussed TinyMCE integration and SMTP server requirements.
 
 <b>9-30-20 | 6:00 P.M - 6:40 P.M:</b>
 Discussing the Sprint 3 Rubrics
+
+<b>10-02-20</b>
+No meetings(midterms week)
+
+<b>10-05-20</b>
+No meetings(midterms week)
+
+<b>10-07-20 | 6:00 P.M - 6:40 P.M:</b>
+Discussed individual assignments for the following week such as getting the login function fixed, experimenting with communication with google, and getting the layout aligned.
