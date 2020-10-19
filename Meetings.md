@@ -59,3 +59,18 @@ No meetings(midterms week)
 
 <b>10-07-20 | 6:00 P.M - 6:40 P.M:</b>
 Discussed individual assignments for the following week such as getting the login function fixed, experimenting with communication with google, and getting the layout aligned.
+
+<b>10-09-20 | 6:00 P.M - 6:40 P.M:</b>
+Getting the Login functionality to work.
+
+<b>10-12-20 | 6:00 P.M - 6:40 P.M:</b>
+Fixing the issues from the backend with the frontend.
+
+<b>10-14-20 | 6:00 P.M - 6:40 P.M:</b>
+Discussed how to run the search and open email functionality.
+
+<b>10-16-20 | 6:00 P.M - 6:40 P.M:</b>
+Continues to work on the search and open email functionality.
+
+<b>10-19-20 | 6:00 P.M - 6:40 P.M:</b>
+Continues to work on the search and open email functionality.
