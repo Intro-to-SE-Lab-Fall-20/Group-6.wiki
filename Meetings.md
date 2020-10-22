@@ -63,13 +63,13 @@ Discussed individual assignments for the following week such as getting the logi
 <b>10-09-20 | 6:00 P.M - 6:40 P.M:</b>
 Getting the Login functionality to work.
 
-<b>10-12-20 | 6:00 P.M - 6:40 P.M:</b>
+<b>10-12-20 | 6:00 P.M - 7:00 P.M:</b>
 Fixing the issues from the backend with the frontend.
 
 <b>10-14-20 | 6:00 P.M - 6:40 P.M:</b>
 Discussed how to run the search and open email functionality.
 
-<b>10-16-20 | 6:00 P.M - 6:40 P.M:</b>
+<b>10-16-20 | 6:00 P.M - 6:30 P.M:</b>
 Continues to work on the search and open email functionality.
 
 <b>10-19-20 | 6:00 P.M - 6:40 P.M:</b>
