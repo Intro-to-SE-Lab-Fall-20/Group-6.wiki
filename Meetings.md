@@ -74,3 +74,6 @@ Continues to work on the search and open email functionality.
 
 <b>10-19-20 | 6:00 P.M - 6:40 P.M:</b>
 Continues to work on the search and open email functionality.
+
+<b>10-21-20 | 6:00 P.M - 8:00 P.M:</b>
+Merging in files into the master branch
