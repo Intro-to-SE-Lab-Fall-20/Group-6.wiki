@@ -77,3 +77,21 @@ Continues to work on the search and open email functionality.
 
 <b>10-21-20 | 6:00 P.M - 8:00 P.M:</b>
 Merging in files into the master branch
+
+<b>10-23-20:</b>
+No meetings
+
+<b>10-26-20:</b>
+No meetings
+
+<b>10-28-20:</b>
+No meetings
+
+<b>10-26-20:</b>
+No meetings
+
+<b>10-30-20 | 6:00 P.M - 8:00 P.M:</b>
+Discuss on the Note-Taking App
+
+<b>11-02-20:</b>
+No meetings
