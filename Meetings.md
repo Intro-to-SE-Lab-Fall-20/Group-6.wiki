@@ -90,7 +90,7 @@ No meetings
 <b>10-26-20:</b>
 No meetings
 
-<b>10-30-20 | 6:00 P.M - 8:00 P.M:</b>
+<b>10-30-20 | 6:00 P.M - 7:00 P.M:</b>
 Discuss on the Note-Taking App
 
 <b>11-02-20:</b>
