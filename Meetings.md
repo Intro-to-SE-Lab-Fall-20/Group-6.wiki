@@ -95,3 +95,19 @@ Discuss on the Note-Taking App
 
 <b>11-02-20:</b>
 No meetings
+
+<b>11-04-20:</b>
+No meetings
+
+<b>11-06-20:</b>
+No meetings
+
+<b>11-09-20:</b>
+No Meetings
+
+<b>11-11-20:</b>
+Working on the Note-Taking App
+
+<b>11-13-20:</b>
+Finishing up on the Note-Taking App
+
